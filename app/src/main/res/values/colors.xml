@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aurora_obsidian">#07090F</color>
+    <color name="aurora_surface">#0D121E</color>
+    <color name="aurora_cyan">#38E8FF</color>
+    <color name="aurora_violet">#9B72FF</color>
+    <color name="aurora_emerald">#34F5A4</color>
+</resources>

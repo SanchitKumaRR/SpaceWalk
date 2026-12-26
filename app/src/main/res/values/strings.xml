@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SpaceWalk</string>
+    <string name="accessibility_service_description">Allows SpaceWalk to inspect screen layout, extract the active browser URL, capture a screenshot region, and perform approved tap, swipe, and typing gestures on your behalf.</string>
+    <string name="tile_label_omni">SpaceWalk</string>
+    <string name="notification_channel_overlay">SpaceWalk Floating Bar</string>
+    <string name="notification_channel_overlay_desc">Keeps the floating SpaceWalk ask bar and active task controls above other apps.</string>
+    <string name="notification_overlay_title">SpaceWalk is active</string>
+    <string name="notification_overlay_text">Tap to open SpaceWalk or manage controls.</string>
+</resources>
